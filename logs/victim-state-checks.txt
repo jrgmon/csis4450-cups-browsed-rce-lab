@@ -1,0 +1,22 @@
+# Raw output logs - CSIS4450 CUPS project (CVE-2024-47176)
+# Victim: ubuntu-victim (192.168.56.104) - vulnerable state
+# Collected: Sun Dec  6 04:38:40 PM MST 2026
+
+## apt policy cups-browsed (installed = vulnerable version)
+cups-browsed:
+  Installed: 2.0.0-0ubuntu10
+  Candidate: 2.0.0-0ubuntu10.3
+
+## apt-mark showhold (four packages frozen)
+cups-browsed
+cups-filters
+libcupsfilters2t64
+libppd2
+
+## ss -lun (discovery ports listening)
+UNCONN 0      0            0.0.0.0:631        0.0.0.0:*          
+UNCONN 0      0            0.0.0.0:5353       0.0.0.0:*          
+UNCONN 0      0               [::]:5353          [::]:*          
+
+## lpstat -v
+device for HP_OfficeJet_Pro: implicitclass://HP_OfficeJet_Pro/

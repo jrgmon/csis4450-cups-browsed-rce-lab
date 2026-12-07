@@ -1,0 +1,6 @@
+W [06/Dec/2026:11:55:25 -0700] CreateProfile failed: org.freedesktop.ColorManager.AlreadyExists:profile id \'HP_OfficeJet_Pro-Gray..\' already exists
+W [06/Dec/2026:11:55:25 -0700] CreateProfile failed: org.freedesktop.ColorManager.AlreadyExists:profile id \'HP_OfficeJet_Pro-DeviceN..\' already exists
+W [06/Dec/2026:12:29:40 -0700] CreateProfile failed: org.freedesktop.ColorManager.AlreadyExists:profile id \'HP_OfficeJet_Pro-Gray..\' already exists
+W [06/Dec/2026:12:29:40 -0700] CreateProfile failed: org.freedesktop.ColorManager.AlreadyExists:profile id \'HP_OfficeJet_Pro-DeviceN..\' already exists
+W [06/Dec/2026:16:21:30 -0700] CreateProfile failed: org.freedesktop.ColorManager.AlreadyExists:profile id \'HP_OfficeJet_Pro-Gray..\' already exists
+W [06/Dec/2026:16:21:30 -0700] CreateProfile failed: org.freedesktop.ColorManager.AlreadyExists:profile id \'HP_OfficeJet_Pro-DeviceN..\' already exists
